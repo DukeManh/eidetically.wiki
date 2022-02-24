@@ -13,3 +13,17 @@
 | **14**   	|    In-session Final Project Demo - Rubric to provided                                                                                                                                                                                                                                                                                                                                       	|                                                                                                                                                                                                                                                                                                                              	| **25%**    	|                	|
 
 
+# Milestones
+
+Date          | Milestone
+------------- | -------------
+17/1/2022     | Review Software Requirements
+24/1/2022     | Design
+30/1/2022     | Development 
+6/3/2022      | Develop test case
+11/3/2022     | Testing 
+8/4/2022      | Create clear documentation
+18/4/2022     | Deployment and distribute on different platforms
+26/4/2022     | Post-implementation review
+
+
