@@ -1,1 +1,0 @@
-this page is to put the table for track issues assigned for each member each week
