@@ -5,8 +5,8 @@
 ### 1) Right Side Bar Button Features:
 - **Sidebar hidden icon (left & Right)**
 - **Delete, Save**
+- **Information: image properties** 
 - **Slide: Slide Show Mode** 
-- **information: image properties** 
 > (Increase/Decrease picture size | Full Screen Mode | Exit button | Next/Previous picture navigator)
 
 - **Edit: Image Editor**
