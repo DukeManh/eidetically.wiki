@@ -16,7 +16,7 @@
   * **Effect:** _Edge Enhance, Emboss, Grungy, Hazy, Lomo, Radial Blur, Sin City, Tilt Shift effects_
   * **Filter:** _Cross Process, Glow Sun, Jarques, Love, Old Boot, Orange Peel, Pin Hole, Sepia, Sun Rise, Vintage_
   * **Orientation:** _Rotate Left, Rotate Right, Flip Horizontally, Flip Vertically_
-  * **Crop:** _Custom (width & height), original, square, banner, round, aspect ratios
+  * **Crop:** _Custom (width & height), original, square, banner, round, aspect ratios)_
   * **Resize:** _with custom width & height_
   * **Shapes:** _Adding Rectangle/Square/Circle shapes with custom opacity adjust bar, Stroke color/width, Shape color_ 
   * **Text:** _Custom text field, Font family dropdown list, Font size, Text color, Opacity, Stroke color/width_
