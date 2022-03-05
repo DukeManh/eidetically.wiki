@@ -11,7 +11,7 @@
 3.	Click "Accept" to Authorize this app for Google
 4.	Create a library and upload an image
 5.	Restart the page and check that changes were saved
-6.      Confirm that the account is still signed in to verify that it is connected properly
+6.	Confirm that the account is still signed in to verify that it is connected properly      
 
 ### Data Used:
 
@@ -40,7 +40,7 @@
 3.	Click "Accept" to Authorize this app for GitHub
 4.	Create a library and upload an image
 5.	Restart the page and check that changes were saved
-6.      Confirm that the account is still signed in to verify that it is connected properly
+6.	Confirm that the account is still signed in to verify that it is connected properly   
 
 ### Data Used:
 
