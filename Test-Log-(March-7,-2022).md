@@ -44,7 +44,7 @@
 
 ### Data Used:
 
-* Test Google Account
+* Test GitHub Account
 * Test Image
 
 ### Expected Results:
