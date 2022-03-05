@@ -8,13 +8,15 @@
 
 1.	Click “Sign In” button
 2.	Click “Sign in with Google”
-3.	Authorize this app for Google
-4.	Upload an image to a library
-5.	Restart the page to confirm that the account is properly connected
+3.	Click "Accept" to Authorize this app for Google
+4.	Create a library and upload an image
+5.	Restart the page and check that changes were saved
+6.      Confirm that the account is still signed in to verify that it is connected properly
 
 ### Data Used:
 
 * Test Google Account
+* Test Image
 
 ### Expected Results:
 
@@ -23,6 +25,35 @@
 ### Actual Results:
 
 * **Google account successfully connected and changes made to page are saved**
+
+
+### 📢 As of March 5, 2020, This feature passes and is considered in working order ✅
+
+***
+
+## Test #2: GitHub Sign-In
+
+### Steps Performed:
+
+1.	Click “Sign In” button
+2.	Click “Sign in with GitHub”
+3.	Click "Accept" to Authorize this app for GitHub
+4.	Create a library and upload an image
+5.	Restart the page and check that changes were saved
+6.      Confirm that the account is still signed in to verify that it is connected properly
+
+### Data Used:
+
+* Test Google Account
+* Test Image
+
+### Expected Results:
+
+* **GitHub account successfully connected and changes made to page are saved**
+
+### Actual Results:
+
+* **GitHub account successfully connected and changes made to page are saved**
 
 
 ### 📢 As of March 5, 2020, This feature passes and is considered in working order ✅
