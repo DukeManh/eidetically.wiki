@@ -10,7 +10,7 @@
 2.	Click “Sign in with Google”
 3.	Click on the Google Test Account to Authorize this App to use that Account
 4.	Create a library and upload an image
-5.	Restart the page and check that changes were saved
+5.	Sign Out and Sign-In and check if changes were saved
 6.	Confirm that the account is still signed in to verify that it is connected properly      
 
 ### Data Used:
