@@ -70,5 +70,22 @@
 
 * **GitHub account successfully connected and changes made to page are saved**
 
+### Proof:
+
+![Test 1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2Fd76ec985-60cd-415e-9448-9a92e0a7c573?alt=media&token=73683134-6658-4e8a-8bac-f0f2686d375b)
+
+![Test 2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2F2a7bf94d-f47a-45b8-9375-e2bf0e543aa4?alt=media&token=1d3b0882-e895-488c-8920-5fbdbf5736a3)
+
+![Test 3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2F04f880dd-f019-474f-9ead-815c56145988?alt=media&token=836837f0-0549-45d2-b755-4bf8f1ca2ff8)
+
+![Test 4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2F58a29f60-a4b3-4d28-aa05-d380f70d2d12?alt=media&token=164bf2af-bb4a-4606-8b48-4e2910000ec9)
+
+![Test 5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2Fef936ae8-87e2-48dc-a773-6234fa7c4248?alt=media&token=bac623bc-e453-45e9-b6cd-164148e180e8)
+
+![Test 6](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2Fd6a5e61e-6af7-40ed-ad1a-7806ba24aa36?alt=media&token=fe4893ef-4480-4a74-9490-6210d304eba0)
+
+![Test 7](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2F62b783c5-b647-4fde-a635-843e5e291f5f?alt=media&token=8f3b7b14-f1d3-44cd-a1e5-1758f5079b2d)
+
+![Test 8](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2Fdf82388c-a88a-4728-be14-c6d8c942df30?alt=media&token=349ddbb0-eeaa-4ac0-9d82-37231fca7889)
 
 ### 📢 As of March 5, 2020, This feature passes and is considered in working order ✅
