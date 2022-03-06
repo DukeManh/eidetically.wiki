@@ -8,7 +8,7 @@
 
 1.	Click “Sign In” button
 2.	Click “Sign in with Google”
-3.	Click "Accept" to Authorize this app for Google
+3.	Click on the Google Test Account to Authorize this App to use that Account
 4.	Create a library and upload an image
 5.	Restart the page and check that changes were saved
 6.	Confirm that the account is still signed in to verify that it is connected properly      
@@ -37,7 +37,7 @@
 
 1.	Click “Sign In” button
 2.	Click “Sign in with GitHub”
-3.	Click "Accept" to Authorize this app for GitHub
+3.	Click on the GitHub Test Account to Authorize this App to use that Account
 4.	Create a library and upload an image
 5.	Restart the page and check that changes were saved
 6.	Confirm that the account is still signed in to verify that it is connected properly   
