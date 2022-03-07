@@ -88,4 +88,10 @@
 
 ![Test 8](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F7JJl77852vCtkrzGL0pJ%2Fdf82388c-a88a-4728-be14-c6d8c942df30?alt=media&token=349ddbb0-eeaa-4ac0-9d82-37231fca7889)
 
+## Test #3: Facebook Sign-In
+
+We will need to write our policy for Facebook and are considering if we would still implement this feature
+
+![image](https://user-images.githubusercontent.com/43376325/156958332-13ef4da4-a74c-4cd9-9dfc-d403d30ab418.png)
+
 ### 📢 As of March 5, 2020, This feature passes and is considered in working order ✅
