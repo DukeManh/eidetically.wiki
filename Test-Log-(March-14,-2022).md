@@ -100,3 +100,32 @@
 ### Proof:
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
+
+## Test #5: Test Search Function
+
+### Steps Performed:
+
+1.	In the search bar search for “Temp-Image”
+2.	Confirm that “Temp-Image” is the correct image and that no other image exists after the search
+3.	In the “National flags collection” library search for “Japan” and confirm that the flag of Japan is the only result
+4.	In the “Interior designer” library search for “Turned on pendant lamps” and confirm that a picture of pendant lamps is the only result
+5.	In the “Healthy meals everyday” library search for “Caesar Salad” and confirm that a picture of Caesar salad is the only result
+
+### Data Used:
+* Test Library
+* Test Image
+* National Flag Library
+* Japan Flag Image
+* Healthy Meals Everyday Test Library
+* Caesar Salad Image
+
+### Expected Results:
+* Search function only returns specified images
+
+### Actual Results:
+* Search function only returns specified images
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
