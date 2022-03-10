@@ -77,3 +77,26 @@
 ### Proof:
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
+
+## Test #4: Adding New Images to Library
+
+### Steps Performed:
+
+1.	Add a new image in the library and name it “Temp-Image”
+2.	Check that the image count on the bottom right increments properly
+3.	Refresh the page and look for the “Temp-Image” image to confirm that changes are made properly
+
+### Data Used:
+* Test Library
+* Test Image
+
+### Expected Results:
+* Test image properly added to test library
+
+### Actual Results:
+* Test image properly added to test library
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
