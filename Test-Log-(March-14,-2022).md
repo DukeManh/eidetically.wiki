@@ -155,3 +155,52 @@
 ### Proof:
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
+
+## Test #8: Test "Open in New Tab" Function
+
+### Steps Performed:
+
+1.	Click on the “Temp” library
+2.	Click on the “Open in new tab” button
+3.	Confirm that the new tab that opened is the “Temp” library
+
+### Data Used:
+* Test Library
+
+### Expected Results:
+* Test Library Opens in New Tab
+
+### Actual Results:
+* Test Library Opens in New Tab
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
+
+## Test #8: Test Share Function
+
+### Steps Performed:
+
+1.	Click on the “Temp” library
+2.	Click on the “Share” button
+3.	Check the top of the screen for the notification saying “Link copied to clipboard”
+4.	Go into an incognito tab or other browser equivalent
+5.	Paste the link and search
+6.	Confirm that the resulting webpage is of the app showing the “Temp” library
+
+### Data Used:
+* Test Library
+* Test Library Link
+
+### Expected Results:
+* Test Library link is properly shared
+
+### Actual Results:
+* Test Library link is properly shared
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
