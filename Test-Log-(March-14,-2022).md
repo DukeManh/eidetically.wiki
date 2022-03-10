@@ -55,3 +55,25 @@
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
+
+## Test #3: Adding New Image Library
+
+### Steps Performed:
+
+1.	Click the plus button next to “Libraries”
+2.	Name the library “Temp”
+3.	Check that the library count on the bottom right of the page increments properly
+4.	Refresh the page and look for the “Temp” library to confirm that changes are made properly
+
+### Data Used:
+* Test Library
+
+### Expected Results:
+* "Temp" Library is added
+
+### Actual Results:
+* "Temp" Library is added
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
