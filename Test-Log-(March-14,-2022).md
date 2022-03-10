@@ -129,3 +129,29 @@
 ### Proof:
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
+
+## Test #7: Test Rename Function
+
+### Steps Performed:
+
+1.	Click on the “Temp” library
+2.	Click on the “Rename” button
+3.	Rename the library to “Foo”
+4.	Refresh the page and confirm that the changes were made properly
+5.	Rename the library back to “Temp”
+6.	Refresh the page and confirm that the changes were made properly
+
+### Data Used:
+* Test Library
+* Test Image
+
+### Expected Results:
+* Rename Function renames image properly
+
+### Actual Results:
+* Rename Function renames image properly
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
