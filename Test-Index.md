@@ -6,7 +6,7 @@
 
 ***
 
-### Test B: Testing Sign In Features
+### Test B: Image Library Functions
 
 -> [Test Log B - March 14, 2022](https://github.com/DukeManh/eidetically/wiki/Test-Log-B-(March-14,-2022))
 
