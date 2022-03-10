@@ -204,3 +204,34 @@
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
+
+## Test #9: Deleting Library with Images
+
+### Steps Performed:
+
+1.	Go into the “Temp” library 
+2.	Add 10 more temp images and call them “Temp-Image-2”, “Temp-Image-3”, etc.
+3.	Check that the image count increments properly for all added images
+4.	Refresh the page to confirm that they are all added properly
+5.	Click on the “Temp” library and click the “Delete” button on the toolbar that shows up
+6.	Delete the library
+7.	Check that the image count is 10 less
+8.	Check the library count and check that it decremented properly
+9.	Refresh the page 
+10.	Search for “Temp-Image” and confirm that it no longer exists
+11.	Search for the other 9 images that were in that library and confirm that they don’t exists either
+
+### Data Used:
+* Test Library
+* Test Images
+
+### Expected Results:
+* Test Library is deleted along with all the images
+
+### Actual Results:
+* Test Library is deleted along with all the images
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
+***
