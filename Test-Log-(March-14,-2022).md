@@ -28,3 +28,29 @@
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
+
+## Test #2: Test Justified Layout
+
+### Steps Performed:
+
+1.	Access the app and go into one of the libraries
+2.	If already not applied, apply the “Justified” layout
+3.	Scroll down from the top to the bottom
+4.	Use the zoom to zoom in all the way 
+5.	Scroll down from the top to the bottom
+6.	Use the zoom to out all the way 
+7.	Scroll down from the top to the bottom
+8.	Confirm that the layout is working
+
+### Data Used:
+* Images in the test library
+
+### Expected Results:
+* Images work in the "Justified" layout
+
+### Actual Results:
+* Images work in the "Justified" layout
+
+### Proof:
+
+### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
