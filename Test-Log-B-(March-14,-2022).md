@@ -154,7 +154,7 @@
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #7: Test Rename Function
+## Test #6: Test Rename Function
 
 ### Steps Performed:
 
@@ -188,7 +188,7 @@
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #8: Test "Open in New Tab" Function
+## Test #7: Test "Open in New Tab" Function
 
 ### Steps Performed:
 
