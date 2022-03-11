@@ -25,6 +25,7 @@
 * Images work in the "Waterfall" layout
 
 ### Proof:
+![Waterfall Layout](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F2mUnPw6jN6SsciBNcR4D%2F2a82527a-7160-42a4-b3f3-4c0731684216?alt=media&token=2c76bfcf-1641-4691-bd56-ae81e9a32a07)
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
@@ -52,6 +53,7 @@
 * Images work in the "Justified" layout
 
 ### Proof:
+![Justified Layout](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F2mUnPw6jN6SsciBNcR4D%2F5e099c9b-d041-4c81-882f-b3a9e15b3bcd?alt=media&token=59bfdb0e-c453-4899-9dda-c30f98ccef33)
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
