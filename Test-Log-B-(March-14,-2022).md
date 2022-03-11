@@ -106,6 +106,8 @@
 
 ### Proof:
 
+![Add Image Test 1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2Fblr1nE88zZvNzusf9Oev%2Fb62d779a-b019-4269-869e-cf69c3575bf7?alt=media&token=0a4126a1-daaf-44da-9b7c-8a93402da86d)
+
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
 
@@ -134,6 +136,20 @@
 * Search function only returns specified images
 
 ### Proof:
+
+![Search Test 1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2F5dee39f5-5acd-43f9-8d55-23a8cf5f9b86?alt=media&token=d08ad7ca-808f-4c87-97e8-e836cff71d4a)
+
+![Search Test 2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2F90b69521-645f-4e29-99c3-ab8af133f9de?alt=media&token=961092a1-f032-49fc-84bc-02f9951d97ed)
+
+![Search Test 3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2F56889112-36f6-4ada-8ef6-e4da2cb041f2?alt=media&token=75d3e01a-34b8-4282-ac15-d9ad4c8e6781)
+
+![Search Test 4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2F0136e811-ba23-47cd-b6df-a51287e5da91?alt=media&token=1b87d3e4-3e10-40d6-a8a6-a2a9c72f7e59)
+
+![Search Test 5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2Fde88bba4-b8e5-44a9-84f5-5a2cff68be2e?alt=media&token=64c93424-21d6-4407-9cd8-455e8b8f3e30)
+
+![Search Test 6](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2F3b6359ad-b496-4f9b-8fbe-1765d6c49cdc?alt=media&token=0116bd02-d710-4d19-8cc8-17cfa4f7c0ff)
+
+![Search Test 7](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FbfXpGkxl9SZ8fG5MKoXg%2F16d141a0-0edf-4a4a-b11a-49d929f3ae3e?alt=media&token=edfb29c9-096d-46ee-a23c-496ca296e34b)
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
