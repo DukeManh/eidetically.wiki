@@ -177,6 +177,14 @@
 
 ### Proof:
 
+![Rename Test 1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FD23B9Yyi9rr9PMY5sb6o%2F83f9d784-6f22-4edc-adf6-2df11c354209?alt=media&token=3095de06-3667-4a7e-9e34-ce081d0a6117)
+
+![Rename Test 2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FD23B9Yyi9rr9PMY5sb6o%2F7bae6811-ab2b-4aab-ba85-6c75029449ea?alt=media&token=d78f4c8c-307b-47c6-b01b-cfb5c90f5e80)
+
+![Rename Test 3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FD23B9Yyi9rr9PMY5sb6o%2Fecaaaa99-0593-4bbe-b8ac-8d3c1a4ea46f?alt=media&token=6ffcf9f3-4eae-4956-8fb0-f6f5f44930b7)
+
+![Rename Test 4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FD23B9Yyi9rr9PMY5sb6o%2F3c66d414-9f8d-4c99-aa24-be50c15bb722?alt=media&token=ec6b10f4-5c3f-49ea-abbd-9d3acb7e9fd7)
+
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
 
@@ -196,8 +204,6 @@
 
 ### Actual Results:
 * Test Library Opens in New Tab
-
-### Proof:
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
@@ -222,8 +228,6 @@
 
 ### Actual Results:
 * Test Library link is properly shared
-
-### Proof:
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
@@ -255,6 +259,12 @@
 * Test Library is deleted along with all the images
 
 ### Proof:
+
+![Delete Test 1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4m4zENI1zBga0eXtNbDN%2F217bdeff-3a04-4b3d-94fc-eb579ba8a0d1?alt=media&token=f7cd5c9b-a020-4900-b747-84bc6b7046b9)
+
+![Delete Test 2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4m4zENI1zBga0eXtNbDN%2F01769597-8370-4697-917b-59ba2d88f235?alt=media&token=883e5a1a-c857-4b4f-9045-e3bf0f841fda)
+
+![Delete Test 3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4m4zENI1zBga0eXtNbDN%2Fa4ba15b5-6eaa-4805-94d7-13d475e064ed?alt=media&token=514ad656-df41-48f9-ae75-49fa1230565f)
 
 ### 📢 As of March 10, 2020, This feature passes and is considered in working order ✅
 ***
