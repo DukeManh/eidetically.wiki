@@ -2,20 +2,26 @@
 ## Test sign in with Google
 1.	Click “Sign In” button
 2.	Click “Sign in with Google”
-3.	Enter Google credentials
-4.	Check that the Google account is properly connected on both ends
+3.	Click on the Google Test Account to Authorize this App to use that Account
+4.	Create a library and upload an image
+5.	Sign Out and Sign-In and check if changes were saved
+6.	Confirm that the account is still signed in to verify that it is connected properly    
 
 ## 	Test sign in with GitHub
 1.	Click “Sign In” button
 2.	Click “Sign in with GitHub”
-3.	Enter GitHub credentials
-4.	Check that the GitHub account is properly connected on both ends
+3.	Click on the GitHub Test Account to Authorize this App to use that Account
+4.	Create a library and upload an image
+5.	Restart the page and check that changes were saved
+6.	Confirm that the account is still signed in to verify that it is connected properly 
 
 ##	Test sign in with Facebook
 1.	Click “Sign In” button
-2.	Click “Sign in with GitHub”
-3.	Enter Facebook credentials
-4.	Check that the Facebook account is properly connected on both ends
+2.	Click “Sign in with Facebook”
+3.	Click on the Facebook Test Account to Authorize this App to use that Account
+4.	Create a library and upload an image
+5.	Restart the page and check that changes were saved
+6.	Confirm that the account is still signed in to verify that it is connected properly 
 
 # Account Test
 ##	Test that “free” accounts don’t have access to “premium” account features
