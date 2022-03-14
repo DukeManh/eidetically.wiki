@@ -1,6 +1,6 @@
 # 📢 System Features List 📢
 
-## Features that need to be implemented
+## Features List
 
 ### 1) Right side bar button features:
 - **Sidebar hidden icon (left & right)**
@@ -38,11 +38,12 @@
 ## Completed features that have been demonstrated
 - **Week 7: Select, Copy, Cut, Paste, Upload - Animations**
 
-## Features planned for demonstration
 - **Week 8:**
-  * Crop features - Crop image size, Text - Adding text to images (Heily & Igor)
-  * Image properties - Change image properties when downloading (Daniel)
-  * When selecting an image for edit, it will zoom into the image (Brian & Igor)
+  * Crop features - Crop image size, Text - Adding text to images 
+  * Image properties - Change image properties when downloading 
+  * When selecting an image for edit, it will zoom into the image 
+
+
 
 
 
