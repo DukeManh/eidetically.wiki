@@ -57,7 +57,7 @@
 5.	Scroll down from the top to the bottom
 6.	Use the zoom to out all the way 
 7.	Scroll down from the top to the bottom
-8.	Do the steps in another library to confirm that the layout is working
+8.	Confirm that the layout is working
 
 ##	Check the “Justified” layout in all the libraries
 1.	Access the app and go into one of the libraries
@@ -67,7 +67,7 @@
 5.	Scroll down from the top to the bottom
 6.	Use the zoom to out all the way 
 7.	Scroll down from the top to the bottom
-8.	Do the steps in another library to confirm that the layout is working
+8.	Confirm that the layout is working
 
 # Image Library Test
 ##	Test adding new image libraries
