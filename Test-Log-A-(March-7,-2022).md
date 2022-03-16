@@ -96,4 +96,4 @@ We will need to write our policy for Facebook and are considering if we would st
 
 ![image](https://user-images.githubusercontent.com/43376325/156958332-13ef4da4-a74c-4cd9-9dfc-d403d30ab418.png)
 
-### 📢 As of March 5, 2020, This feature doesn't pass and is not in working order ✅
+### 📢 As of March 5, 2020, This feature doesn't pass and is not in working order ❌
