@@ -210,18 +210,18 @@ Round:
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #5: Test All Image Resizing Options 
+## Test #5: Test Image Resizing
 
 ### Steps Performed:
 
 1.	Go into a library and select an image
 2.	Click on the “Edit” button
 3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Crop” option
-5.	Select the “Square” crop and then click “Apply”
-6.	Check the library and confirm that the crop was correctly applied to the image
+4.	Select the “Resize” option
+5.	Change the height to be “100” and then click “Apply”
+6.	Check the library and confirm that the resize was correctly applied to the image
 7.	Refresh the page to confirm that the changes are saved
-8.	Repeat steps 1-7 for the other crops (“Banner”, “Round”, “5:4” and “4:3”)
+8.	Repeat steps 1-7 for the other heights in increments of 100 as well as Widths in increments of 100
 
 ### Data Used:
 * Test Images
