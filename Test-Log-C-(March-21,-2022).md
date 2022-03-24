@@ -2,7 +2,7 @@
 
 ***
 
-## Test #1: Test All Image Effects
+## Test #1: Test Image Effects
 
 ### Steps Performed:
 
