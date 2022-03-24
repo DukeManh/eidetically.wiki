@@ -74,83 +74,6 @@
 7.	Check if the link leads to the correct images
 8.	Do steps 1-7 for other images
 
-# Image Editing Test
-##	Test image level adjust feature (Brightness, Contrast, Exposure, Saturation)
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Adjust” option
-5.	Adjust the brightness slider all the way to the left and click “Apply”
-6.	Check the library and confirm that the brightness of the image was changed
-7.	Refresh the page to confirm that the changes are saved
-8.	Select the image again to be edited
-9.	This time move the brightness slider all the way to the right and click “Apply”
-10.	Check the library and confirm that the brightness of the image was changed
-11.	Refresh the page to confirm that the changes are saved
-12.	Now repeat steps 1-11 for the “Contrast”, “Exposure” and “Saturation” sliders
-
-##	Test all possible orientations for images
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Orientation” option
-5.	Click on “Rotate Left” and then click “Apply”
-6.	Check the library and confirm that the effect was correctly applied to the image
-7.	Refresh the page to confirm that the changes are saved
-8.	Repeat steps 1-7 for the other orientations (“Rotate Right”, “Flip Horizontally”, “Flip Vertically”)
-9.	Once all those buttons are tested do steps 1-4 once again
-10.	Use the angle slider and change the angle of the image from 0 to 90 and then click “Apply”
-11.	Check the library and confirm that the orientation change was correctly applied to the image
-12.	Refresh the page to confirm that the changes are saved
-
-##	Test all possible crops for image
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Crop” option
-5.	Select the “Square” crop and then click “Apply”
-6.	Check the library and confirm that the crop was correctly applied to the image
-7.	Refresh the page to confirm that the changes are saved
-8.	Repeat steps 1-7 for the other crops (“Banner”, “Round”, “5:4” and “4:3”)
-
-##	Test resizing for images
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Resize” option
-5.	Change the height to be “100” and then click “Apply”
-6.	Check the library and confirm that the resize was correctly applied to the image
-7.	Refresh the page to confirm that the changes are saved
-8.	Repeat steps 1-7 for the other heights in increments of 100 as well as Widths in increments of 100 as well
-
-##	Test adding shapes to images 
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Shapes” option
-5.	Add a square
-6.	Change the color, opacity, stroke to random values and then click “Apply”
-7.	Check the library and confirm that the shape was correctly added to the image
-8.	Refresh the page to confirm that the changes are saved
-9.	Repeat steps 1-7 for the other shapes with varying opacity, stroke color, stroke width and fill color
-
-##	Test adding text to images
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Text” option
-5.	Change the default text
-6.	Change the font
-7.	Change the font size 
-8.	Change to fill color to something other than black
-9.	Change the opacity
-10.	Change the stroke color
-11.	Change the text width
-12.	Click the “Apply” button
-13.	Check the library and confirm that the shape was correctly added to the image
-14.	Refresh the page to confirm that the changes are saved
-15.	Repeat steps 1-14 with other settings
-
 About Tab Test
 ##	Check that the “Contact” tab sends an email to the proper email address (One of the developers)
 1.	Click on the “About” button on the toolbar
@@ -158,7 +81,6 @@ About Tab Test
 3.	Select the email app of your choosing
 4.	Send an email
 5.	Check the receiving email address to see if the email properly sent through or not
-
 
 ***
 
@@ -263,6 +185,82 @@ About Tab Test
 6.	Check the library and confirm that the effect was correctly applied to the image
 7.	Refresh the page to confirm that the changes are saved
 8.	Repeat steps 1-7 for all the other Filters (“Glow Sun”, “Jarques”, “Love”, “Old Boot”, “Orange Peel”, “Pin Hole”, “Sepia”, “Sun Rise” and “Vintage”)
+
+##	Test image level adjust feature (Brightness, Contrast, Exposure, Saturation)
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Adjust” option
+5.	Adjust the brightness slider all the way to the left and click “Apply”
+6.	Check the library and confirm that the brightness of the image was changed
+7.	Refresh the page to confirm that the changes are saved
+8.	Select the image again to be edited
+9.	This time move the brightness slider all the way to the right and click “Apply”
+10.	Check the library and confirm that the brightness of the image was changed
+11.	Refresh the page to confirm that the changes are saved
+12.	Now repeat steps 1-11 for the “Contrast”, “Exposure” and “Saturation” sliders
+
+##	Test all possible orientations for images
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Orientation” option
+5.	Click on “Rotate Left” and then click “Apply”
+6.	Check the library and confirm that the effect was correctly applied to the image
+7.	Refresh the page to confirm that the changes are saved
+8.	Repeat steps 1-7 for the other orientations (“Rotate Right”, “Flip Horizontally”, “Flip Vertically”)
+9.	Once all those buttons are tested do steps 1-4 once again
+10.	Use the angle slider and change the angle of the image from 0 to 90 and then click “Apply”
+11.	Check the library and confirm that the orientation change was correctly applied to the image
+12.	Refresh the page to confirm that the changes are saved
+
+##	Test all possible crops for image
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Crop” option
+5.	Select the “Square” crop and then click “Apply”
+6.	Check the library and confirm that the crop was correctly applied to the image
+7.	Refresh the page to confirm that the changes are saved
+8.	Repeat steps 1-7 for the other crops (“Banner”, “Round”, “5:4” and “4:3”)
+
+##	Test resizing for images
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Resize” option
+5.	Change the height to be “100” and then click “Apply”
+6.	Check the library and confirm that the resize was correctly applied to the image
+7.	Refresh the page to confirm that the changes are saved
+8.	Repeat steps 1-7 for the other heights in increments of 100 as well as Widths in increments of 100 as well
+
+##	Test adding shapes to images 
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Shapes” option
+5.	Add a square
+6.	Change the color, opacity, stroke to random values and then click “Apply”
+7.	Check the library and confirm that the shape was correctly added to the image
+8.	Refresh the page to confirm that the changes are saved
+9.	Repeat steps 1-7 for the other shapes with varying opacity, stroke color, stroke width and fill color
+
+##	Test adding text to images
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Text” option
+5.	Change the default text
+6.	Change the font
+7.	Change the font size 
+8.	Change to fill color to something other than black
+9.	Change the opacity
+10.	Change the stroke color
+11.	Change the text width
+12.	Click the “Apply” button
+13.	Check the library and confirm that the shape was correctly added to the image
+14.	Refresh the page to confirm that the changes are saved
+15.	Repeat steps 1-14 with other settings
 
 # Image Toolbar Test
 ##	Test “Select” button
