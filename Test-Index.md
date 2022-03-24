@@ -14,5 +14,13 @@
 
 ***
 
+### Test C: Image Editing Functions
+
+-> [Test Log c - March 21, 2022](https://github.com/DukeManh/eidetically/wiki/Test-Log-C-(March-21,-2022))
+
+### ---> Overall results of test B: ✅ All Performed Test Passed (With Some Exceptions) ✅
+
+***
+
 
 
