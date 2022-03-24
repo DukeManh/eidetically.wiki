@@ -127,12 +127,26 @@
 * Test Images
 
 ### Expected Results:
-* All Effects are Applied Properly on the Test Images
+* All Orientation Changes are Applied Properly on the Test Images
 
 ### Actual Results:
-* All Effects are Applied Properly on the Test Images
+* All Orientation Changes are Applied Properly on the Test Images
 
 ### Proof:
+
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2F61210dd8-299c-4a08-be16-f8fb91554143?alt=media&token=27a0d16d-aa04-411a-b7e2-d8a1c135f0e5)
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2Fae49f1fc-7da4-489d-8d82-925d7dd0a1dd?alt=media&token=02746b3a-0719-46af-a889-ac3f12c15237)
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2F8670a684-3630-49ad-9f83-f0fabe44c1a7?alt=media&token=a56fd98b-70d3-42ed-84df-fc354c8e51c9)
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2Fa5980d27-fbb6-4b5b-a571-cde5fd5dae1f?alt=media&token=a6ebc5b3-ef0c-48e2-93e5-c69933381621)
+
+![5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2Fc87ebe51-6477-4a25-bd93-689d4ad83278?alt=media&token=0cd68691-ad66-4974-89ae-93ba91cc0f2f)
+
+![6](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2Fc685323c-e6f3-4fab-bec3-c312a822b35d?alt=media&token=848e0931-cc8c-442b-9c97-a0e65332934d)
+
+![7](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FUkpr2xELFO0qIoIFYdos%2F077d6d50-3291-4176-a4f6-2627eeb9fedc?alt=media&token=598ab17c-af95-45a0-9f46-becde7b49951)
 
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
