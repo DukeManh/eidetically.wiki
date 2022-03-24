@@ -131,6 +131,7 @@
 
 ### Actual Results:
 * All Orientation Changes are Applied Properly on the Test Images
+* Angle slider does not work properly (Issue with the external editor)
 
 ### Proof:
 
@@ -172,7 +173,7 @@
 
 ### Actual Results:
 * All Crops are Applied Properly on the Test Images
-* Circle crop has issues which will be fixed
+* Circle crop does not work properly (Issue with the external editor)
 
 ### Proof:
 
