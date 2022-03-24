@@ -118,7 +118,7 @@
 6.	Check the library and confirm that the effect was correctly applied to the image
 7.	Refresh the page to confirm that the changes are saved
 8.	Repeat steps 1-7 for the other orientations (“Rotate Right”, “Flip Horizontally”, “Flip Vertically”)
-9.	Once all those buttons are tested do steps 1-4 once again
+9.	Once all those buttons are tested test the angle slider
 10.	Use the angle slider and change the angle of the image from 0 to 90 and then click “Apply”
 11.	Check the library and confirm that the orientation change was correctly applied to the image
 12.	Refresh the page to confirm that the changes are saved
