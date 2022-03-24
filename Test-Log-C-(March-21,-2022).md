@@ -321,6 +321,77 @@ Round:
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
+## Test #8: Test Image Levels
+
+### Steps Performed:
+
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Adjust” option
+5.	Adjust the brightness slider all the way to the left and click “Apply”
+6.	Check the library and confirm that the brightness of the image was changed
+7.	Refresh the page to confirm that the changes are saved
+8.	Select the image again to be edited
+9.	This time move the brightness slider all the way to the right and click “Apply”
+10.	Check the library and confirm that the brightness of the image was changed
+11.	Refresh the page to confirm that the changes are saved
+12.	Now repeat steps 1-11 for the “Contrast”, “Exposure” and “Saturation” sliders
+
+### Data Used:
+* Test Images
+
+### Expected Results:
+* All Changes are Applied Properly on the Test Images
+
+### Actual Results:
+* All Changes are Applied Properly on the Test Images
+
+### Proof:
+
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F8f66ec96-69e8-49a5-bb03-5f49b1de0e6c?alt=media&token=26a8166d-0382-4be3-afff-566a6bf85766)
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F5ff12051-5fc0-4c62-9c6c-94c3625f8457?alt=media&token=c38dd5a7-2e20-4779-86a7-b9d4d164a7ef)
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F8a9cf1c9-df67-4e38-bfdf-3353d754926f?alt=media&token=723c2d92-70fc-4d86-bab1-4fde4f920997)
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Fe2819031-c4e6-4b15-b3ae-8a799d5df0a8?alt=media&token=2ed2b517-4d23-42c6-b189-615366c80813)
+
+![5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F05c80d9b-2b8a-48b6-83f3-db749b29e10a?alt=media&token=5899b281-75bd-4f1e-b961-a3b2d8ef863d)
+
+![6](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Fe0f1753a-b634-4c55-adf9-f9ef22b2edae?alt=media&token=d9bcad14-f347-4e55-b09a-2c5e4fb7038c)
+
+![7](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F596afee2-04e1-44db-93f2-b4d3d492128b?alt=media&token=917abaf2-4f43-48f2-8350-6dc986703618)
+
+![8](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F508cfa75-c277-4f83-bfe9-bee97b2f04d8?alt=media&token=439379bd-34de-4939-b504-1fd054baeb1c)
+
+![9a](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F65fea4a0-94cc-4f78-92f6-ccfa198ee7c8?alt=media&token=bdf47f2a-2d20-4634-b58a-31e357b53f13)
+
+![9](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F65fea4a0-94cc-4f78-92f6-ccfa198ee7c8?alt=media&token=bdf47f2a-2d20-4634-b58a-31e357b53f13)
+
+![10](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Fc9cc1954-f06a-4d20-9301-36ead6c03f8b?alt=media&token=478fc02d-b15f-44d2-8e33-696860251d2d)
+
+![11](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Fd02a61d5-5895-4ca9-bda1-5fa7e6a25bc3?alt=media&token=a42da6a6-680f-41d9-ac4b-c38b088f380d)
+
+![12](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F702d51c2-b694-479f-89b6-e3e26940f121?alt=media&token=c92305c6-ecb9-4dfc-b5c2-b9145e25008f)
+
+![13](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Fe6e0557e-878c-42c1-9516-07e3bbce6809?alt=media&token=5e9a30fd-0479-4386-ad02-00bcfc0407f1)
+
+![14](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F45e1b1e2-bd3e-4876-99bd-648286c5e952?alt=media&token=4105dffe-274b-47ee-a436-709dccacba1e)
+
+![15](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F4a059cdf-de55-4f98-9d1c-91a463f91bbe?alt=media&token=272c917e-aa04-4578-b051-30a8614f8b17)
+
+![16](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F822eb75f-dd19-4ab4-b85f-7c5bd253240b?alt=media&token=b5d8292d-2c5e-4dd4-8542-b1e9ed561a09)
+
+![17](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Fa3655f47-5397-47fb-a4f1-4b8367704cb1?alt=media&token=0496ab93-a53a-4b05-968b-753e901fff2a)
+
+![18](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2F3d85e6d2-02a6-42af-8f9a-eb6ac94b6665?alt=media&token=9ca320da-721e-4afc-9a5a-397fbf15b18b)
+
+![19](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FYmg5Wwxto9u3CmzAjgrK%2Faa6e7d07-6f15-4995-8596-f07d0663562d?alt=media&token=f567f5f3-ed74-4027-9ccc-b23f861ae17c)
+
+### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
+***
+
 Testing Reset Function
 - 
 
