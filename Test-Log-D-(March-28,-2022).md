@@ -64,7 +64,6 @@
 8.	Check the library and see if it’s still there
 9.	Refresh the page and check if the image still exists in the library
 
-
 ##	Test “Delete” button
 1.	Add an image and call it “Temp-Image-2”
 2.	Check that the image count increments properly
@@ -79,11 +78,6 @@
 3.	Click the “Zoom In”, “Zoom Out” and “Fullscreen” buttons on the top of the view and confirm that they work as intended
 4.	Go through the images in the slideshow view until the last image in the library
 5.	Exit out of the view using the “Exit” button and confirm it functions properly as well
-
-##	Test edit button
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
 
 ##	Test save button
 1.	Go into a library and select an image
