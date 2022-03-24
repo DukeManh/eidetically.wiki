@@ -17,7 +17,7 @@
 9. Repeat steps 1-7 for all the other effects (“Emboss”, “Grungy”, “Hazy”, “Lomo”, “Radial Blur”, “Sin City” and “Tilt Shift”)
 
 ### Data Used:
-* Test Images (Color Wheel), Taken From: https://www.hgtv.com/design/decorating/design-101/color-wheel-primer
+* Test Image
 
 ### Expected Results:
 * All Effects are Applied Properly on the Test Images
@@ -46,7 +46,7 @@
 8.	Repeat steps 1-7 for all the other Filters (“Glow Sun”, “Jarques”, “Love”, “Old Boot”, “Orange Peel”, “Pin Hole”, “Sepia”, “Sun Rise” and “Vintage”)
 
 ### Data Used:
-* Test Images (Color Wheel), Taken From: https://www.hgtv.com/design/decorating/design-101/color-wheel-primer
+* Test Image
 
 ### Expected Results:
 * All Filters are Applied Properly on the Test Images
