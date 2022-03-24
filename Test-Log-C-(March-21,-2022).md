@@ -227,14 +227,16 @@ Round:
 * Test Images
 
 ### Expected Results:
-* All Effects are Applied Properly on the Test Images
+* All Changes are Applied Properly on the Test Images
 
 ### Actual Results:
-* All Effects are Applied Properly on the Test Images
+* Option to resize does not work (Issue with the external editor)
 
 ### Proof:
 
-### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
+## N/a
+
+### 📢 As of March 21, 2020, This feature fails ❌
 ***
 
 ## Test #6: Test Adding Shapes to Images
