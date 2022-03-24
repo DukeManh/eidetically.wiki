@@ -123,7 +123,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #4: Test All Image Crops
+## Test #5: Test All Image Crops
 
 ### Steps Performed:
 
@@ -150,7 +150,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #5: Test All Image Resizing Options 
+## Test #6: Test All Image Resizing Options 
 
 ### Steps Performed:
 
@@ -177,7 +177,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #6: Test Adding Shapes to Images
+## Test #7: Test Adding Shapes to Images
 
 ### Steps Performed:
 
@@ -205,7 +205,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #7: Test Adding Text to Images
+## Test #8: Test Adding Text to Images
 
 ### Steps Performed:
 
