@@ -35,15 +35,15 @@
 
 ### Steps Performed:
 
-1. Go into a library and select an image
-2. Click on the “Edit” button
-3. Confirm that the edit view and the selected image appears within the edit screen
-4. Select the “Effects” option
-5. Select the first effect (“Edge Enhance”) and then click “Apply”
-6. Click "Save"
-7. Check the library and confirm that the effect was correctly applied to the image
-8. Refresh the page to confirm that the changes are saved
-9. Repeat steps 1-7 for all the other effects (“Emboss”, “Grungy”, “Hazy”, “Lomo”, “Radial Blur”, “Sin City” and “Tilt Shift”)
+##	Test all image filters
+1.	Go into a library and select an image
+2.	Click on the “Edit” button
+3.	Confirm that the edit view and the selected image appears within the edit screen
+4.	Select the “Filters” option
+5.	Select the first filter (“Cross Process”) and then click “Apply”
+6.	Check the library and confirm that the effect was correctly applied to the image
+7.	Refresh the page to confirm that the changes are saved
+8.	Repeat steps 1-7 for all the other Filters (“Glow Sun”, “Jarques”, “Love”, “Old Boot”, “Orange Peel”, “Pin Hole”, “Sepia”, “Sun Rise” and “Vintage”)
 
 ### Data Used:
 * Test Images (Color Wheel), Taken From: https://www.hgtv.com/design/decorating/design-101/color-wheel-primer
