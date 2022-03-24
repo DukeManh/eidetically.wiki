@@ -109,42 +109,10 @@
 
 ### Proof:
 
-
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #4: Test All Image Orientations
-
-### Steps Performed:
-
-1.	Go into a library and select an image
-2.	Click on the “Edit” button
-3.	Confirm that the edit view and the selected image appears within the edit screen
-4.	Select the “Orientation” option
-5.	Click on “Rotate Left” and then click “Apply”
-6.	Check the library and confirm that the effect was correctly applied to the image
-7.	Refresh the page to confirm that the changes are saved
-8.	Repeat steps 1-7 for the other orientations (“Rotate Right”, “Flip Horizontally”, “Flip Vertically”)
-9.	Once all those buttons are tested do steps 1-4 once again
-10.	Use the angle slider and change the angle of the image from 0 to 90 and then click “Apply”
-11.	Check the library and confirm that the orientation change was correctly applied to the image
-12.	Refresh the page to confirm that the changes are saved
-
-### Data Used:
-* Test Images
-
-### Expected Results:
-* All Effects are Applied Properly on the Test Images
-
-### Actual Results:
-* All Effects are Applied Properly on the Test Images
-
-### Proof:
-
-### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
-***
-
-## Test #5: Test All Image Crops
+## Test #4: Test All Image Crops
 
 ### Steps Performed:
 
@@ -171,7 +139,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #6: Test All Image Resizing Options 
+## Test #5: Test All Image Resizing Options 
 
 ### Steps Performed:
 
@@ -198,7 +166,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #7: Test Adding Shapes to Images
+## Test #6: Test Adding Shapes to Images
 
 ### Steps Performed:
 
@@ -226,7 +194,7 @@
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #8: Test Adding Text to Images
+## Test #7: Test Adding Text to Images
 
 ### Steps Performed:
 
