@@ -168,12 +168,43 @@
 * Test Images
 
 ### Expected Results:
-* All Effects are Applied Properly on the Test Images
+* All Crops are Applied Properly on the Test Images
 
 ### Actual Results:
-* All Effects are Applied Properly on the Test Images
+* All Crops are Applied Properly on the Test Images
+* Circle crop has issues which will be fixed
 
 ### Proof:
+
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2F11043512-75ce-405a-a01a-f28d440034ae?alt=media&token=bbbb23da-0d53-4232-8eee-33318b816f5c)
+
+Square:
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2Fcd347ea9-6660-42bb-9ba1-ff21551e7af3?alt=media&token=dc8c871b-4f7c-4262-9eda-41e3ec209631)
+
+Banner:
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2F47ea03d5-ecb7-4082-85e1-15a72efad27a?alt=media&token=a083cca8-fc58-4f75-863d-2d0407696e73)
+
+Round:
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2Ffa48dec6-c518-4cc6-be32-e941e53c2f52?alt=media&token=b92aeb4e-8703-4b84-a2fb-69d51f96a2de)
+
+5:4
+
+![5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2F83749d65-a762-4155-8a5f-ae34ef8e7410?alt=media&token=77b610c5-da8c-4bf4-aaa5-4e8829436ea7)
+
+4:3
+
+![6](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2Ff207529d-62c7-44bc-9589-982316f60a19?alt=media&token=891f7daf-f31d-4965-a2cc-82cf090296e2)
+
+6:4
+
+![7](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2Fdaf5d8f2-f223-4651-ad4c-8292b30df062?alt=media&token=dfd2df10-806c-426f-ad5f-9e20baf31265)
+
+16:9
+
+![8](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FTrLewLW3zv2CL8Q01ftw%2F672e52a0-26b2-4a8c-9888-154f2ffe08ce?alt=media&token=ca871dfa-e856-4ce9-9df9-af2ed2655870)
 
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
