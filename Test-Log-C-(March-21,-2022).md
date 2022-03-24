@@ -257,12 +257,22 @@ Round:
 * Test Images
 
 ### Expected Results:
-* All Effects are Applied Properly on the Test Images
+* All Shapes are Applied Properly on the Test Images
 
 ### Actual Results:
-* All Effects are Applied Properly on the Test Images
+* All Shapes are Applied Properly on the Test Images
 
 ### Proof:
+
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FQaEkscuoQD3VYHPtKw4j%2Fdca85ae9-3902-41e5-92bc-b7d115519f0b?alt=media&token=4ced6de5-1cd9-4400-a4cd-22db74dfbbb4)
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FQaEkscuoQD3VYHPtKw4j%2F56d6be3f-4f76-4278-ba6e-98eb4f673f44?alt=media&token=b152e56c-43af-475f-81e2-5a6ce37bd486)
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FQaEkscuoQD3VYHPtKw4j%2F253a14bd-4e0d-4f7a-91e8-16efd8bb6832?alt=media&token=45ec7903-f6f3-4b80-976c-3b8c738b8714)
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FQaEkscuoQD3VYHPtKw4j%2Fe599f7ff-bfef-4671-8673-975afa704d63?alt=media&token=16d3c884-2dda-4bc4-b81a-ec893a013a33)
+
+![5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FQaEkscuoQD3VYHPtKw4j%2Fa2636d8e-e497-4fa9-835b-d82a3633ffe6?alt=media&token=9dc82289-a539-46b8-ab54-7cb4480d4e64)
 
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
