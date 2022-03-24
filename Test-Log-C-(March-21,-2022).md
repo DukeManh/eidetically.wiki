@@ -392,11 +392,67 @@ Round:
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
 
-Testing Reset Function
-- 
+## Test #9: Test Reset Function
 
-Testing Redo Function
--
+### Steps Performed:
 
-Testing Full Screen Mode
-- 
+1. Go into a library and select an image
+2. Attempt to change the filter
+3. Press the reset function
+4. Confirm that the image goes back to it's previous state
+
+### Data Used:
+* Test Images
+
+### Expected Results:
+* All Changes are Removed
+
+### Actual Results:
+* All Changes are Removed
+
+### Proof:
+
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FvtBj4IeaelKiO5kU58JI%2F77982bcc-98d6-492a-a040-2941a4c36d9d?alt=media&token=b8bc8cee-3570-467c-93d9-c23409b9efc0)
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FvtBj4IeaelKiO5kU58JI%2F54485577-fac3-4bc1-85c3-dac37c8e45d2?alt=media&token=406ddf25-fec7-43dd-967c-aa1ae0d1075c)
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FvtBj4IeaelKiO5kU58JI%2F6893e49b-7458-488f-a3a2-23fca5e99cd2?alt=media&token=33c54b37-1636-4565-8190-2935a31f63db)
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FvtBj4IeaelKiO5kU58JI%2F32715a72-67a0-4f8c-9b0d-3fed202c633b?alt=media&token=978d5fc6-db39-4d45-b235-87b19a7dc7d4)
+
+### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
+***
+
+## Test #10: Test Full Screen Edit Function
+
+### Steps Performed:
+
+1. Go into a library and select an image
+2. Go into the edit view
+3. Enter the full screen view
+4. Confirm the full screen view
+5. Make a change
+6. Save changes
+7. Check the library to see if changes were made
+
+### Data Used:
+* Test Images
+
+### Expected Results:
+* Full screen view functions properly
+
+### Actual Results:
+* Full screen view functions properly
+
+### Proof:
+
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FlVKzuF7aTo67FEMXnlO9%2Fc843faab-773d-46a1-8306-c3206cc62910?alt=media&token=791dbcd0-03cd-4f8a-926e-64506ef5db77)
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FlVKzuF7aTo67FEMXnlO9%2F9cd0ba26-73bf-4963-b13f-5f7998ea6b19?alt=media&token=223eee7d-3f06-4170-bbd7-616bd06cd287)
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FlVKzuF7aTo67FEMXnlO9%2F92215053-a8b4-4cba-93b6-218b2ed15c73?alt=media&token=f3510684-37df-46ea-a2ec-b931f206dc01)
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2FlVKzuF7aTo67FEMXnlO9%2F9bfc9b2a-8225-4e84-b9f4-4d24ed1885d3?alt=media&token=31dae64a-b53e-47a0-bf7e-0393c9fddd83)
+
+### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
+***
