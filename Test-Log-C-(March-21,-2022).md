@@ -77,6 +77,31 @@
 
 ### Proof:
 
+![1](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F4903ed9c-76a7-4e88-b7f9-9c42aea9bfe6?alt=media&token=2f3d76a8-41b1-4898-b8b3-9fdf20cf3382)
+
+![2](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F0f8381a9-a1e4-4371-a1ca-bae0275a639b?alt=media&token=fa41eb70-5dd5-4c5d-86d3-9e3cb2808a52)
+
+![3](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2Fe79913d0-d244-450d-a4ef-f6854b7f2b2c?alt=media&token=c86e6cf7-4e5b-443a-be69-736de5bea656)
+
+![4](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F422f4ee4-96a8-40ad-be48-1917966dc1e9?alt=media&token=96a7a728-8861-4d97-a313-ca138456ac75)
+
+![5](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F3b15f4a1-ab6a-457b-807b-6bc704b949dd?alt=media&token=896480ac-c7e8-4094-aed8-5f2fb9fc0ad2)
+
+![6](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F932814fa-1dac-4153-a494-f83f7ac3637f?alt=media&token=91969b8b-c858-41c7-b9e1-e1078e683d97)
+
+![7](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F80b9b7d8-2a89-4bf7-bb28-9d9064ca26c4?alt=media&token=b13f2b87-7219-4ef9-aafa-8aeca15d2d0e)
+
+![8](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2Fa6e83dfd-284a-464c-9ff8-e6cbc172e5f9?alt=media&token=bb6287df-b70b-41a4-a840-fc8276c6598a)
+
+![9](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F510bba39-9792-447f-bbe6-243d3d7002e2?alt=media&token=659ed59a-7157-43bb-acd7-f2cd6e630e16)
+
+![10](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2Fac9b5b93-fed5-446f-9b15-8c8ad3574404?alt=media&token=56509c13-f716-454c-8822-54cfd2c18fe0)
+
+![11](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F851db8c1-2e01-4952-b757-e361cb2a852e?alt=media&token=e5e7b37c-fce8-4d1c-adf7-5bb70ed60db1)
+
+![12](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F49f69afb-7f34-4d61-9e87-b2da7903bd3f?alt=media&token=4af9e0e9-8f32-4323-9e44-30a2a221529e)
+
+![13](https://firebasestorage.googleapis.com/v0/b/dropit-7ae30.appspot.com/o/THz1VFjRqTfFdzTEAP33Eph19A42%2F4uw7zIAlUGvJUwO2NGOI%2F0562e34a-6ece-470e-9823-77dfdf7b963b?alt=media&token=8ed86b2e-a0cd-484c-bee7-7b4b1753f753)
 
 ### 📢 As of March 21, 2020, This feature passes and is considered in working order ✅
 ***
