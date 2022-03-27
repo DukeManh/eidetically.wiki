@@ -1,4 +1,4 @@
-# Test To Be Completed
+# Test To Be Completed (20% Remaining)
 
 # Account Test
 ##	Test that “free” accounts don’t have access to “premium” account features
@@ -84,7 +84,7 @@ About Tab Test
 
 ***
 
-# Completed Test
+# Completed Test (80% Completed or In Progress)
 
 # Sign In test 
 ## Test sign in with Google
