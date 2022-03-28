@@ -46,34 +46,6 @@
 7.	Scroll down from the top to the bottom
 8.	Confirm that the layout is working
 
-# Image Sidebar Test
-##	Adding tags to an Image
-1.	Upload a test image and name it “Temp-Image”
-2.	Add the tag “Temp” to the image
-3.	Refresh the page to confirm that the tags are added properly
-
-##	Adding notes to an image
-1.	Select the “Temp-Image” 
-2.	In the notes section add “Hello World”
-3.	Refresh the page to confirm that the tags are added properly
-
-##	Test if link is correct
-1.	Select any image in the library
-2.	Copy the link under the notes section
-3.	Paste the link into a browser
-4.	Confirm that the resulting image is the same one selected in the app
-5.	Do steps 1-4 for other images
-
-##	Check if image information is accurate
-1.	Select an image 
-2.	Look for the image within the database
-3.	Check if the size is the same
-4.	Check if the file type is the same
-5.	Check if the “Last Updated” date is the same
-6.	Check if the upload date is the same
-7.	Check if the link leads to the correct images
-8.	Do steps 1-7 for other images
-
 About Tab Test
 ##	Check that the “Contact” tab sends an email to the proper email address (One of the developers)
 1.	Click on the “About” button on the toolbar
@@ -261,6 +233,34 @@ About Tab Test
 13.	Check the library and confirm that the shape was correctly added to the image
 14.	Refresh the page to confirm that the changes are saved
 15.	Repeat steps 1-14 with other settings
+
+# Image Sidebar Test
+##	Adding tags to an Image
+1.	Upload a test image and name it “Temp-Image”
+2.	Add the tag “Temp” to the image
+3.	Refresh the page to confirm that the tags are added properly
+
+##	Adding notes to an image
+1.	Select the “Temp-Image” 
+2.	In the notes section add “Hello World”
+3.	Refresh the page to confirm that the tags are added properly
+
+##	Test if link is correct
+1.	Select any image in the library
+2.	Copy the link under the notes section
+3.	Paste the link into a browser
+4.	Confirm that the resulting image is the same one selected in the app
+5.	Do steps 1-4 for other images
+
+##	Check if image information is accurate
+1.	Select an image 
+2.	Look for the image within the database
+3.	Check if the size is the same
+4.	Check if the file type is the same
+5.	Check if the “Last Updated” date is the same
+6.	Check if the upload date is the same
+7.	Check if the link leads to the correct images
+8.	Do steps 1-7 for other images
 
 # Image Toolbar Test
 ##	Test “Select” button
