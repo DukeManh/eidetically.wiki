@@ -178,7 +178,7 @@
 
 ### Steps Performed:
 
-1.	Add an image and call it “Temp-Image-2”
+1.	Add an image and call it “Temp”
 2.	Check that the image count increments properly
 3.	Refresh the page to confirm that it is saved properly
 4.	Select the image and click on the “Delete” button
