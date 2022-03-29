@@ -122,14 +122,14 @@
 
 ### Steps Performed:
 
-1.	Go into a library
-2.	Click on the select button on the sidebar
-3.	Click an image in the library
-4.	The selected image should now be the image that was clicked on
-5.	Click on the “Copy” button
-6.	Click the "Paste" button to paste the image into another library
-7.      Paste the image in a document
-8.	Confirm that the pasted image is correct
+1. Go into a library
+2. Click on the select button on the sidebar
+3. Click an image in the library
+4. The selected image should now be the image that was clicked on
+5. Click on the “Copy” button
+6. Click the "Paste" button to paste the image into another library
+7. Paste the image in a document
+8. Confirm that the pasted image is correct
 
 ### Data Used:
 * Test Image
@@ -149,12 +149,12 @@
 
 ### Steps Performed:
 
-1.	Go into a library
-2.	Click on the select button on the sidebar
-3.	Click an image in the library
-4.	The selected image should now be the image that was clicked on
-5.	Click on the “Cut” button
-6.      Click the "Paste" button to paste the image into another library
+1. Go into a library
+2. Click on the select button on the sidebar
+3. Click an image in the library
+4. The selected image should now be the image that was clicked on
+5. Click on the “Cut” button
+6. Click the "Paste" button to paste the image into another library
 7.	Paste the image on a document
 8.	Confirm that the pasted image is correct
 9.	Check the library and see if it’s still there
