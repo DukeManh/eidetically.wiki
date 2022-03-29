@@ -22,5 +22,13 @@
 
 ***
 
+### Test D: Sidebar Test
+
+-> [Test Log D - March 28, 2022](https://github.com/DukeManh/eidetically/wiki/Test-Log-D-(March-28,-2022))
+
+### ---> Overall results of test D: ✅ All Performed Test Passed ✅
+
+***
+
 
 
