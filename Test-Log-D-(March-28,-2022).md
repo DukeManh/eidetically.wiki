@@ -2,29 +2,7 @@
 
 ***
 
-## Test #1: Add Tags to an Image
-
-### Steps Performed:
-
-1.	Upload a test image and name it “Temp-Image”
-2.	Add the tag “Temp” to the image
-3.	Refresh the page to confirm that the tags are added properly
-
-### Data Used:
-* Test Image
-
-### Expected Results:
-* Tags are added to the image
-
-### Actual Results:
-* Tags are added to the image
-
-### Proof:
-
-### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
-***
-
-## Test #2: Add Notes to an Image
+## Test #1: Add Notes to an Image
 
 ### Steps Performed:
 
@@ -46,7 +24,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #3: Test Image Link
+## Test #2: Test Image Link
 
 ### Steps Performed:
 
@@ -69,7 +47,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #4: Test Image Information
+## Test #3: Test Image Information
 
 ### Steps Performed:
 
@@ -95,7 +73,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #5: Test Image Selection
+## Test #4: Test Image Selection
 
 ### Steps Performed:
 
@@ -118,7 +96,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #6: Test Image Copying and Pasting
+## Test #5: Test Image Copying and Pasting
 
 ### Steps Performed:
 
@@ -145,7 +123,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #7: Test Image Cutting and Pasting
+## Test #6: Test Image Cutting and Pasting
 
 ### Steps Performed:
 
@@ -174,7 +152,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #8: Test Image Deletion
+## Test #7: Test Image Deletion
 
 ### Steps Performed:
 
@@ -199,7 +177,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #9: Test Slide Function
+## Test #8: Test Slide Function
 
 ### Steps Performed:
 
@@ -223,7 +201,7 @@
 ### 📢 As of March 28, 2020, This feature passes and is considered in working order ✅
 ***
 
-## Test #10: Test Save Function
+## Test #9: Test Save Function
 
 ### Steps Performed:
 
