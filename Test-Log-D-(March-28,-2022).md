@@ -30,7 +30,7 @@
 
 1.	Select the “Temp-Image” 
 2.	In the notes section add “Hello World”
-3.	Refresh the page to confirm that the tags are added properly
+3.	Refresh the page to confirm that the Note is added properly
 
 ### Data Used:
 * Test Image
