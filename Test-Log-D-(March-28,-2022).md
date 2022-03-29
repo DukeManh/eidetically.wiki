@@ -135,10 +135,8 @@
 4. The selected image should now be the image that was clicked on
 5. Click on the “Cut” button
 6. Click the "Paste" button to paste the image into another library
-7.	Paste the image on a document
-8.	Confirm that the pasted image is correct
-9.	Check the library and see if it’s still there
-10.	Refresh the page and check if the image still exists in the library
+7.	Check the library and see if it’s still there
+8.	Refresh the page and check if the image still exists in the library
 
 ### Data Used:
 * Test Image
