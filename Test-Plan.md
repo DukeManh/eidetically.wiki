@@ -1,4 +1,7 @@
-# Test To Be Completed (20% Remaining)
+# Test To Be Completed (0% Remaining)
+
+***
+# Completed Test Included in Final Submission (20% Completed)
 
 # Account Test
 ##	Test that “free” accounts don’t have access to “premium” account features
@@ -54,9 +57,7 @@ About Tab Test
 4.	Send an email
 5.	Check the receiving email address to see if the email properly sent through or not
 
-***
-
-# Completed Test (80% Completed or In Progress)
+# Completed Test (80% Completed)
 
 # Sign In test 
 ## Test sign in with Google
